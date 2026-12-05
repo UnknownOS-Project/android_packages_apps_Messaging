@@ -17,6 +17,8 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- The name of the application as it appears under the main Launcher icon and in various activity titles -->
+    <!-- UnknownOS: own name, so no library or overlay translation replaces it -->
+    <string name="u_app_name" translatable="false">U Messages</string>
     <string name="app_name" translatable="false">U Messages</string>
 
     <!-- The name of the application as it appears in external share intent dialogs -->
